@@ -13,7 +13,41 @@ these sample points within the desired range.
 3. Evaluate the Function: Compute the function values at each of these sample points. 
 4. Compute Mean, Variance and Cross Correlation: Use Scilab's functions to calculate the 
 mean and variance of the computed function values. 
-5. Display Results: Output the computed mean variance and Cross Correlation 
+5. Display Results: Output the computed mean variance and Cross Correlation
+CODE:
+clc;
+clear;
+
+// Input signals
+X = [5 8 10 12 15];
+Y = [2 4 6 8 10];
+
+// Number of samples
+N = length(X);
+
+// Mean
+mean_X = sum(X) / N;
+
+
+// Variance
+variance_X = sum((X - mean_X).^2) / N;
+
+
+// Display only values
+disp(mean_X);
+disp(variance_X);
+
+// Cross correlation
+Rxy = xcorr(X, Y);
+
+// Cross-correlation waveform
+figure();
+plot(Rxy);
+xlabel("Lag");
+ylabel("Cross Correlation");
+title("Cross Correlation Waveform");
+xgrid();
+ 
 # PROCEDURE 
  Refer Algorithms and write code for the experiment. 
  Open SCILAB in System 
