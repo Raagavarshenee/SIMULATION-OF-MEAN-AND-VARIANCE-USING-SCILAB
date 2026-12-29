@@ -24,8 +24,16 @@ mean and variance of the computed function values.
  Verify the generated results
 # CALCULATION 
 
+<img width="975" height="1600" alt="WhatsApp Image 2026-12-29 at 6 13 29 PM" src="https://github.com/user-attachments/assets/37f36b50-55f8-4aa9-97fc-b77010bfb9ee" />
 
-# TABULATION 
+
+
+MODEL GRAPH
+
+<img width="1599" height="859" alt="WhatsApp Image 2026-12-29 at 7 41 35 PM" src="https://github.com/user-attachments/assets/807bee38-5fa8-435f-90f8-f7c47ddbc257" />
+
+
 
 
 # RESULT 
+Hence, mean, variance, and correaltion are simulated and analysed using scilab software.
