@@ -66,6 +66,10 @@ MODEL GRAPH
 
 <img width="1599" height="859" alt="WhatsApp Image 2026-12-29 at 7 41 35 PM" src="https://github.com/user-attachments/assets/807bee38-5fa8-435f-90f8-f7c47ddbc257" />
 
+MARK SPLIT-UP:
+<img width="1600" height="748" alt="WhatsApp Image 2026-12-30 at 2 30 25 PM" src="https://github.com/user-attachments/assets/db749dd8-e3b0-44da-ace6-8a5310a48586" />
+
+
 
 
 
